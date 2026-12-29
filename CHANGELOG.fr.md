@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7ad2ab21f0178841122a5db78428e04a5178b46aa9376a6afb406bf4f29ee442 -->
+<!-- phil-dev source-sha256=1b7f6049395c3cb27a4c2497e86f51bf6f3baf4943de78075ff2f6bd991481fb -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,17 @@
 Tous les changements notables de `phil/content-transfer` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.1-alpha - 2026-12-29
+
+### Modifié
+
+- L'aperçu ne vérifie pas les liens d'un élément gardé ou relié : [la documentation](doc/fr/transfers.md) le dit.
+- Les dépendances de développement nomment `phil/bench`, qui exécute les bancs d'essai.
+
+### Sécurité
+
+- Un fichier partagé par plusieurs éléments n'est haché qu'une fois : un petit paquet ne peut plus occuper le serveur.
 
 ## 0.2.0-alpha - 2026-12-18
 

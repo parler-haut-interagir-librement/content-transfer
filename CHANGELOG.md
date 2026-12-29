@@ -6,6 +6,17 @@ All notable changes to `phil/content-transfer` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.1-alpha - 2026-12-29
+
+### Changed
+
+- The preview does not check the links of an item kept or linked: [the documentation](doc/transfers.md) says so.
+- The development requirements name `phil/bench`, which runs the benchmarks.
+
+### Security
+
+- A file shared by many items is hashed once, so a small package can no longer keep the server busy.
+
 ## 0.2.0-alpha - 2026-12-18
 
 ### Changed
